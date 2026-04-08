@@ -1,0 +1,69 @@
+body {
+  font-family: Arial, sans-serif;
+  background-color: #f4f4f4;
+}
+
+h1 {
+  margin-left: 150px;
+}
+
+h4 {
+  margin-left: 130px;
+}
+
+.header {
+  line-height: 10px;
+}
+
+.container {
+  width: 500px;
+  margin: 50px auto;
+  background: white;
+  padding: 20px;
+  border-radius: 8px;
+  border: 3px solid thistle;
+}
+
+#form {
+  margin-top: 30px;
+}
+
+textarea {
+  width: 70%;
+  height: 60px;
+  padding: 10px;
+  border: 2px solid thistle;
+  border-radius: 5px;
+}
+
+button {
+  margin-top: 10px;
+  padding: 10px 15px;
+  background: thistle;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+#posts div {
+  background: #eee;
+  margin-top: 10px;
+  padding: 10px;
+  position: relative;
+  border-radius: 5px;
+}
+
+.options {
+  position: absolute;
+  top: 10px;
+  right: 10px;
+}
+
+.options i {
+  margin-left: 10px;
+  cursor: pointer;
+}
+
+.options i:hover {
+  color: red;
+}
